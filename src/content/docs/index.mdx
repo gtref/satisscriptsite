@@ -1,40 +1,37 @@
 ---
-title: Welcome to Starlight
-description: Get started building your docs site with Starlight.
+title: Welcome to SatisScript (SS)
+description: SatisScript (SS) is a small, typed scripting language and interpreter written in TypeScript. It is designed for simple scripts and uses familiar syntax for variables, printing values, arithmetic, comparisons, and conditionals.
 template: splash # Remove or comment out this line to display the site sidebar on this page.
 hero:
-  tagline: Congrats on setting up a new Starlight project!
+  tagline: Write Simply. Execute Smartly.
   image:
-    file: ../../assets/houston.webp
+    file: ../../assets/icon.jpg
   actions:
-    - text: Example Guide
+    - text: Tutorial
       link: /guides/example/
       icon: right-arrow
-    - text: Read the Starlight docs
-      link: https://starlight.astro.build
+    - text: Github Repo 
+      link: https://github.com/SatisCorprperation/SatisScript
       icon: external
       variant: minimal
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
+import { Icon } from '@astrojs/starlight/components';
 
-## Next steps
+## Features
 
 <CardGrid stagger>
-	<Card title="Update content" icon="pencil">
-		Edit `src/content/docs/index.mdx` to see this page change.
+	<Card title="Simple Syntax" >
+		Write clean, readable scripts with familiar programming constructs and minimal complexity.
 	</Card>
-	<Card title="Change page layout" icon="document">
-		Delete `template: splash` in `src/content/docs/index.mdx` to display a
-		sidebar on this page.
+	<Card title="Typed Values" >
+		Work with numbers, strings, and booleans through a structured value system.
 	</Card>
-	<Card title="Add new content" icon="add-document">
-		Add Markdown or MDX files to `src/content/docs` to create new pages.
+	<Card title="Built-in Cli" >
+		Run your .ss scripts directly from the command line.
 	</Card>
-	<Card title="Configure your site" icon="setting">
-		Edit your `sidebar` and other config in `astro.config.mjs`.
-	</Card>
-	<Card title="Read the docs" icon="open-book">
-		Learn more in [the Starlight Docs](https://starlight.astro.build/).
+	<Card title="Interpreter Architecture" >
+		A TypeScript-powered interpreter with dedicated lexer, parser, AST, and execution modules.
 	</Card>
 </CardGrid>

@@ -1,11 +1,45 @@
 ---
-title: Example Guide
-description: A guide in my new Starlight docs site.
+title: Introduction
+description: SatisScript (SS) is a small, statically typed scripting language and interpreter written in TypeScript. 
 ---
 
-Guides lead a user through a specific task they want to accomplish, often with a sequence of steps.
-Writing a good guide requires thinking about what your users are trying to do.
+# SatisScript
 
-## Further reading
+**Small Language. Big Possibilities.**
 
-- Read [about how-to guides](https://diataxis.fr/how-to-guides/) in the Diátaxis framework
+SatisScript (SS) is a small, statically typed scripting language and interpreter written in TypeScript. It is designed for simple scripts and uses familiar programming concepts such as variables, printing values, arithmetic, comparisons, and conditionals.
+
+> **Project Status:** SatisScript is an early-stage project. Language features, syntax, and CLI commands may change as development progresses.
+
+## Features
+
+- Number and string literals
+- Block-scoped `let` and `const` declarations
+- Boolean literals (`true` and `false`)
+- Arithmetic operators (`+`, `-`, `*`, `/`)
+- Comparison operators (`<`, `>`, `==`)
+- Conditional statements (`if` and `else`)
+- Condition-based `for` loops
+- `print()` statement
+- Single-line comments using `#`
+- F-string interpolation using `${variable}`
+- Command-line runner for `.ss` source files
+- Visual Studio Code extension support
+
+## Quick Start
+
+```bash
+git clone https://github.com/SatisCorprperation/SatisScript.git
+cd SatisScript
+npm install
+npm start -- run sample.ss
+```
+
+
+## Repository
+
+[GitHub Repository](https://github.com/SatisCorprperation/SatisScript)
+
+---
+
+**SatisScript** — Small Language. Big Possibilities.
