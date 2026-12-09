@@ -7,6 +7,8 @@ description: SatisScript (SS) is a small, statically typed scripting language an
 
 This guide explains how to install SatisScript and configure the project on your local machine.
 
+If you don't want to download the source please go to the section `Optional: VS Code extention`
+
 ## Prerequisites
 
 Before installing SatisScript, make sure the following tools are installed:
@@ -83,6 +85,9 @@ npm install
 **Script execution issues**
 
 Verify that the source file exists and uses the `.ss` extension.
+
+## Optional: VS Code extention
+If you want to skip these steps you can download our Visual Studio Code Extension [From this link](https://marketplace.visualstudio.com/items?itemName=gtref.satisscript-vscode)
 
 ## Next Step
 
