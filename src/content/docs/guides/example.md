@@ -34,6 +34,7 @@ cd SatisScript
 npm install
 npm start -- run sample.ss
 ```
+Or download out extension for Visual Studio Code [From this link](https://marketplace.visualstudio.com/items?itemName=gtref.satisscript-vscode)
 
 
 ## Repository
