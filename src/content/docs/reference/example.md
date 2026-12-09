@@ -170,7 +170,7 @@ Use a `for` loop to repeat code while a condition remains true.
 ```js
 let count = 1;
 
-for (; count < 6;) {
+for (count < 6) {
     print(count);
     count = count + 1;
 }
@@ -181,7 +181,7 @@ for (; count < 6;) {
 ```js
 let number = 5;
 
-for (; number > 0;) {
+for (number > 0) {
     print(number);
     number = number - 1;
 }
@@ -195,7 +195,7 @@ print("Finished!");
 let number = 1;
 let total = 0;
 
-for (; number < 6;) {
+for (number < 6) {
     total = total + number;
     number = number + 1;
 }
@@ -252,7 +252,7 @@ A simple program combining multiple language features.
 let number = 1;
 let total = 0;
 
-for (; number < 11;) {
+for (number < 11) {
     if (number > 5) {
         total = total + number;
     }
